@@ -79,4 +79,4 @@ public with sharing class TechzyAccountService {
         return accounts.size();
     }
 }
-//sample apex class created by mfz
+//sample apex class created by mfzzz
