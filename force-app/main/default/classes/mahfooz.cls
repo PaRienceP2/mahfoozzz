@@ -3,4 +3,4 @@ public with sharing class mahfooz {
 // file created by mahfoozzz
     }
 }
-// techzy consulting
+//today mfz is doing Git cherry pick and git log & more.
