@@ -4,4 +4,5 @@ public with sharing class mahfooz {
     }
 }
 //today mfz is doing Git cherry pick and git log & more.
-//now mfz is performing cherry-pick command to another ok.
+
+//techzy Consulting Ser.
